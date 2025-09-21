@@ -1,0 +1,284 @@
+<html>
+  <head>
+    <title></title>
+    <meta charset="utf-8" />
+    <link
+      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/font-face.css"
+      rel="stylesheet"
+    />
+    <link href="styles/fontawesome.css" rel="stylesheet" />
+    <link href="styles/regular.css" rel="stylesheet" />
+    <link href="styles/solid.css" rel="stylesheet" />
+    <link href="styles/brands.css" rel="stylesheet" />
+    <link href="styles/global.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="movie-conrainer"></div>
+    <script>
+      var data = {
+        title: "اختصاصی نماوا",
+        data: [
+          {
+            id: 1,
+            title: "The Shawshank Redemption",
+            poster: "https://moviesapi.ir/images/tt0111161_poster.jpg",
+            year: "1994",
+            country: "USA",
+            runtime: "142",
+            director: "Frank Darabont",
+            actors: "Tim Robbins, Morgan Freeman, Bob Gunton",
+            plot: "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+            imdb_id: "tt0111161",
+            imdb_rating: "9.3",
+            website: "N/A",
+            genres: ["Crime", "Drama"],
+            images: [
+              "https://moviesapi.ir/images/tt0111161_screenshot1.jpg",
+              "https://moviesapi.ir/images/tt0111161_screenshot2.jpg",
+              "https://moviesapi.ir/images/tt0111161_screenshot3.jpg",
+            ],
+          },
+          {
+            id: 2,
+            title: "The Godfather",
+            poster: "https://moviesapi.ir/images/tt0068646_poster.jpg",
+            year: "1972",
+            country: "USA",
+            runtime: "175",
+            director: "Francis Ford Coppola",
+            actors: "Marlon Brando, Al Pacino, James Caan",
+            plot: "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+            imdb_id: "tt0068646",
+            imdb_rating: "9.2",
+            website: "N/A",
+            genres: ["Crime", "Drama"],
+            images: [
+              "https://moviesapi.ir/images/tt0068646_screenshot1.jpg",
+              "https://moviesapi.ir/images/tt0068646_screenshot2.jpg",
+              "https://moviesapi.ir/images/tt0068646_screenshot3.jpg",
+            ],
+          },
+          {
+            id: 3,
+            title: "The Godfather: Part II",
+            poster: "https://moviesapi.ir/images/tt0071562_poster.jpg",
+            year: "1974",
+            country: "USA",
+            runtime: "202",
+            director: "Francis Ford Coppola",
+            actors: "Al Pacino, Robert De Niro, Robert Duvall",
+            plot: "The early life and career of Vito Corleone in 1920s New York is portrayed while his son expands and tightens his grip on his crime syndicate.",
+            imdb_id: "tt0071562",
+            imdb_rating: "9.0",
+            website: "N/A",
+            genres: ["Crime", "Drama"],
+            images: [
+              "https://moviesapi.ir/images/tt0071562_screenshot1.jpg",
+              "https://moviesapi.ir/images/tt0071562_screenshot2.jpg",
+              "https://moviesapi.ir/images/tt0071562_screenshot3.jpg",
+            ],
+          },
+          {
+            id: 4,
+            title: "The Dark Knight",
+            poster: "https://moviesapi.ir/images/tt0468569_poster.jpg",
+            year: "2008",
+            country: "USA, UK",
+            runtime: "152",
+            director: "Christopher Nolan",
+            actors: "Christian Bale, Heath Ledger, Aaron Eckhart",
+            plot: "When the menace known as the Joker emerges, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+            imdb_id: "tt0468569",
+            imdb_rating: "9.0",
+            website: "N/A",
+            genres: ["Action", "Crime", "Drama"],
+            images: [
+              "https://moviesapi.ir/images/tt0468569_screenshot1.jpg",
+              "https://moviesapi.ir/images/tt0468569_screenshot2.jpg",
+              "https://moviesapi.ir/images/tt0468569_screenshot3.jpg",
+            ],
+          },
+          {
+            id: 5,
+            title: "12 Angry Men",
+            poster: "https://moviesapi.ir/images/tt0050083_poster.jpg",
+            year: "1957",
+            country: "USA",
+            runtime: "96",
+            director: "Sidney Lumet",
+            actors: "Henry Fonda, Lee J. Cobb, Martin Balsam",
+            plot: "A jury holdout attempts to prevent a miscarriage of justice by forcing his colleagues to reconsider the evidence.",
+            imdb_id: "tt0050083",
+            imdb_rating: "8.9",
+            website: "N/A",
+            genres: ["Crime", "Drama"],
+            images: [
+              "https://moviesapi.ir/images/tt0050083_screenshot1.jpg",
+              "https://moviesapi.ir/images/tt0050083_screenshot2.jpg",
+              "https://moviesapi.ir/images/tt0050083_screenshot3.jpg",
+            ],
+          },
+          {
+            id: 6,
+            title: "Schindler's List",
+            poster: "https://moviesapi.ir/images/tt0108052_poster.jpg",
+            year: "1993",
+            country: "USA",
+            runtime: "195",
+            director: "Steven Spielberg",
+            actors: "Liam Neeson, Ralph Fiennes, Ben Kingsley",
+            plot: "In German-occupied Poland, Oskar Schindler gradually becomes concerned for his Jewish workforce after witnessing their persecution.",
+            imdb_id: "tt0108052",
+            imdb_rating: "8.9",
+            website: "N/A",
+            genres: ["Biography", "Drama", "History"],
+            images: [
+              "https://moviesapi.ir/images/tt0108052_screenshot1.jpg",
+              "https://moviesapi.ir/images/tt0108052_screenshot2.jpg",
+              "https://moviesapi.ir/images/tt0108052_screenshot3.jpg",
+            ],
+          },
+          {
+            id: 7,
+            title: "Pulp Fiction",
+            poster: "https://moviesapi.ir/images/tt0110912_poster.jpg",
+            year: "1994",
+            country: "USA",
+            runtime: "154",
+            director: "Quentin Tarantino",
+            actors: "John Travolta, Uma Thurman, Samuel L. Jackson",
+            plot: "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+            imdb_id: "tt0110912",
+            imdb_rating: "8.9",
+            website: "N/A",
+            genres: ["Crime", "Drama"],
+            images: [
+              "https://moviesapi.ir/images/tt0110912_screenshot1.jpg",
+              "https://moviesapi.ir/images/tt0110912_screenshot2.jpg",
+              "https://moviesapi.ir/images/tt0110912_screenshot3.jpg",
+            ],
+          },
+          {
+            id: 8,
+            title: "The Lord of the Rings: The Return of the King",
+            poster: "https://moviesapi.ir/images/tt0167260_poster.jpg",
+            year: "2003",
+            country: "USA, New Zealand",
+            runtime: "201",
+            director: "Peter Jackson",
+            actors: "Elijah Wood, Viggo Mortensen, Ian McKellen",
+            plot: "Gandalf and Aragorn lead the World of Men against Sauron's army to draw his gaze from Frodo and Sam as they approach Mount Doom with the One Ring.",
+            imdb_id: "tt0167260",
+            imdb_rating: "8.9",
+            website: "N/A",
+            genres: ["Adventure", "Drama", "Fantasy"],
+            images: [
+              "https://moviesapi.ir/images/tt0167260_screenshot1.jpg",
+              "https://moviesapi.ir/images/tt0167260_screenshot2.jpg",
+              "https://moviesapi.ir/images/tt0167260_screenshot3.jpg",
+            ],
+          },
+          {
+            id: 9,
+            title: "The Good, the Bad and the Ugly",
+            poster: "https://moviesapi.ir/images/tt0060196_poster.jpg",
+            year: "1966",
+            country: "Italy, Spain, West Germany, USA",
+            runtime: "161",
+            director: "Sergio Leone",
+            actors: "Clint Eastwood, Eli Wallach, Lee Van Cleef",
+            plot: "A bounty hunting scam joins two men in an uneasy alliance against a third in a race to find a fortune in gold buried in a remote cemetery.",
+            imdb_id: "tt0060196",
+            imdb_rating: "8.9",
+            website: "N/A",
+            genres: ["Western"],
+            images: [
+              "https://moviesapi.ir/images/tt0060196_screenshot1.jpg",
+              "https://moviesapi.ir/images/tt0060196_screenshot2.jpg",
+              "https://moviesapi.ir/images/tt0060196_screenshot3.jpg",
+            ],
+          },
+          {
+            id: 10,
+            title: "Fight Club",
+            poster: "https://moviesapi.ir/images/tt0137523_poster.jpg",
+            year: "1999",
+            country: "USA, Germany",
+            runtime: "139",
+            director: "David Fincher",
+            actors: "Brad Pitt, Edward Norton, Helena Bonham Carter",
+            plot: "An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more.",
+            imdb_id: "tt0137523",
+            imdb_rating: "8.8",
+            website: "N/A",
+            genres: ["Drama"],
+            images: [
+              "https://moviesapi.ir/images/tt0137523_screenshot1.jpg",
+              "https://moviesapi.ir/images/tt0137523_screenshot2.jpg",
+              "https://moviesapi.ir/images/tt0137523_screenshot3.jpg",
+            ],
+          },
+        ],
+      };
+      var originalData = [...data.data];
+      function renderMovie() {
+        var movieConrainer = document.getElementById("movie-conrainer");
+        var movieItemList = "<div class='movie'>";
+        movieItemList +=
+          "<div class='header'><h1 class='title'>" + data.title + "</h1>";
+        movieItemList +=
+          "<div><button onclick='sortMovies()' class='btn-arrow'><i class='fa-solid fa-arrow-up'></i></button><button onclick='resetMovie()'class='btn-arrow'><i class='fa-solid fa-arrows-rotate'></i></button></div></div>";
+        movieItemList += "<ul class='list'>";
+        for (i = 0; i < data.data.length; i++) {
+          var actors = data.data[i].actors.split(", ");
+          var actorLink = actors.map(function (actor) {
+            return "<a href='#'>" + actor + "</a>";
+          });
+          var countries = data.data[i].country.split(", ");
+          var countryLink = countries.map(function (country) {
+            return "<a href='#'>" + country + "</a>";
+          });
+          movieItemList +=
+            "<li class='items' data-runtime='" +
+            data.data[i].runtime +
+            "'><div class='box'><div class='movie-cover'><img class='movie-image' src='" +
+            data.data[i].poster +
+            "'/><button class='movie-trailer'>مشاهده تریلر</button></div><div class='movie-detail'><span class='movie-title'>دانلود فیلم " +
+            data.data[i].title +
+            data.data[i].year +
+            "</span><div class='item'><i class='fa-regular fa-clock'></i><span class='run-time'>زمان : " +
+            data.data[i].runtime +
+            " دقیقه</span></div><div class='item'><i class='fa-solid fa-film'></i><span> ژانر : <a href='#'>" +
+            data.data[i].genres.join(",") +
+            "</a></span></div><div><i class='fas fa-user-tie'></i><span> کارگردان : <a>" +
+            data.data[i].director +
+            "</a></span></div><div class='item'><i class='fa-solid fa-face-laugh-beam'></i><span> ستارگان : " +
+            actorLink.join(",") +
+            "</span></div><div class='item'><i class='fa-solid fa-earth-americas'></i><span> محصول کشور : " +
+            countryLink.join(",") +
+            "</span></div><span> داستان : " +
+            data.data[i].plot +
+            "</span></div><div class='left-side'><div class='movie-imdb'><span class='rate-num'>" +
+            data.data[i].imdb_rating +
+            "/10</span><span>11.5K Votes</span><span class='rate-logo'>IMDB</span></div><div class='square'><i class='fa-regular fa-closed-captioning'></i></div><span class='btn-heart'><i class='fa-regular fa-heart'></i></span><span class='btn-heart btn-heart__small'><i class='fa-solid fa-plus'></i></span></div></div></li>";
+        }
+        movieItemList += "</ul></div>";
+        movieConrainer.innerHTML = movieItemList;
+      }
+
+      function sortMovies() {
+        var list = document.querySelector(".list");
+        var movies = Array.from(list.getElementsByClassName("items"));
+        movies.sort((a, b) => {
+          return parseInt(a.dataset.runtime) - parseInt(b.dataset.runtime);
+        });
+        list.innerHTML = "";
+        movies.forEach((item) => list.appendChild(item));
+      }
+      function resetMovie() {
+        renderMovie();
+      }
+      renderMovie(originalData);
+    </script>
+  </body>
+</html>
